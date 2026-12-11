@@ -88,9 +88,9 @@ class Theja:
 
 <div align="center">
 
-<a href="https://github.com/GANDHAPUDITHEJA/REPO_NAME_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GANDHAPUDITHEJA&repo=REPO_NAME_1&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/GANDHAPUDITHEJA/REPO_NAME_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GANDHAPUDITHEJA&repo=REPO_NAME_2&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/GANDHAPUDITHEJA/REPO_NAME_3"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GANDHAPUDITHEJA&repo=REPO_NAME_3&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/GANDHAPUDITHEJA/AI-Customer-Support-Multi-Agent-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GANDHAPUDITHEJA&repo=AI-Customer-Support-Multi-Agent-System&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/GANDHAPUDITHEJA/Computer_Self_Assistant_Kira"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GANDHAPUDITHEJA&repo=Computer_Self_Assistant_Kira&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/GANDHAPUDITHEJA/RAG_PIPELINE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GANDHAPUDITHEJA&repo=RAG_PIPELINE&theme=tokyonight&hide_border=true" /></a>
 
 </div>
 
