@@ -10,7 +10,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=7c3aed&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=GANDHAPUDITHEJA&label=Profile%20Views&color=7c3aed&style=for-the-badge" />
 <a href="https://linkedin.com/in/gandhapuditheja"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:gandhapuditeja@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
@@ -88,9 +88,9 @@ class Theja:
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=REPO_NAME_1&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=REPO_NAME_2&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME_3"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=REPO_NAME_3&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/YOUR_GITHUB_USERNAME/Computer_Self_Assistant_Kira"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=Computer_Self_Assistant_Kira&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/YOUR_GITHUB_USERNAME/RAG_PIPELINE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=RAG_PIPELINE&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/YOUR_GITHUB_USERNAME/AI-Customer-Support-Multi-Agent-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=AI-Customer-Support-Multi-Agent-System&theme=tokyonight&hide_border=true" /></a>
 
 </div>
 
