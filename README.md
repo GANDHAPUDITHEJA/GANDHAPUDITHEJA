@@ -86,13 +86,13 @@ class Theja:
 
 </div>
 
-<div align="center">
+<!-- <div align="center">
 
 <a href="https://github.com/GANDHAPUDITHEJA/RAG_PIPELINE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GANDHAPUDITHEJA&repo=RAG_PIPELINE&theme=tokyonight&hide_border=true" /></a>
 <a href="https://github.com/GANDHAPUDITHEJA/AI-Customer-Support-Multi-Agent-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GANDHAPUDITHEJA&repo=AI-Customer-Support-Multi-Agent-System&theme=tokyonight&hide_border=true" /></a>
 <a href="https://github.com/GANDHAPUDITHEJA/College_Attendance_App"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GANDHAPUDITHEJA&repo=College_Attendance_App&theme=tokyonight&hide_border=true" /></a>
 
-</div>
+</div> -->
 
 ---
 
