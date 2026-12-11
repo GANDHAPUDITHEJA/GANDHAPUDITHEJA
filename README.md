@@ -1,4 +1,4 @@
-<!-- Replace every YOUR_GITHUB_USERNAME with your real GitHub username -->
+<!-- Replace every GANDHAPUDITHEJA with your real GitHub username -->
 
 <div align="center">
 
@@ -88,9 +88,9 @@ class Theja:
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME/Computer_Self_Assistant_Kira"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=Computer_Self_Assistant_Kira&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME/RAG_PIPELINE"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=RAG_PIPELINE&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME/AI-Customer-Support-Multi-Agent-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=AI-Customer-Support-Multi-Agent-System&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/GANDHAPUDITHEJA/REPO_NAME_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GANDHAPUDITHEJA&repo=REPO_NAME_1&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/GANDHAPUDITHEJA/REPO_NAME_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GANDHAPUDITHEJA&repo=REPO_NAME_2&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/GANDHAPUDITHEJA/REPO_NAME_3"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GANDHAPUDITHEJA&repo=REPO_NAME_3&theme=tokyonight&hide_border=true" /></a>
 
 </div>
 
@@ -108,12 +108,12 @@ class Theja:
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=GANDHAPUDITHEJA&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GANDHAPUDITHEJA&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=GANDHAPUDITHEJA&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=GANDHAPUDITHEJA&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
