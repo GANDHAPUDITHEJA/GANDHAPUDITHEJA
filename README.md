@@ -108,7 +108,6 @@ class Theja:
 
 <div align="center">
 
-
 <img src="https://streak-stats.demolab.com/?user=GANDHAPUDITHEJA&theme=tokyonight&hide_border=true" />
 
 
